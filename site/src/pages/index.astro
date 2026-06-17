@@ -1,0 +1,340 @@
+---
+import "../styles/global.css";
+
+const osLayers = [
+  {
+    code: "01",
+    name: "Signal",
+    title: "识别真实问题",
+    body: "不追热点，先抓真实抱怨、支付动作和重复出现的需求。",
+  },
+  {
+    code: "02",
+    name: "Judgment",
+    title: "选择高价值问题",
+    body: "用价值、可交付性、AI 放大空间和复用潜力筛掉噪音。",
+  },
+  {
+    code: "03",
+    name: "Project",
+    title: "变成可交付任务",
+    body: "把模糊想法切成有边界、有产出、有验收标准的项目。",
+  },
+  {
+    code: "04",
+    name: "Execution",
+    title: "借助 AI 快速执行",
+    body: "用 AI 提速，但保留人的判断、取舍、审稿和交付责任。",
+  },
+  {
+    code: "05",
+    name: "Sedimentation",
+    title: "沉淀成资产",
+    body: "把一次交付整理成模板、清单、流程、文档和可复用技能。",
+  },
+  {
+    code: "06",
+    name: "Enlargement",
+    title: "放大为业务",
+    body: "只放大已验证的能力，变成服务、产品、流程或公开资产。",
+  },
+];
+
+const products = [
+  {
+    id: "merchant",
+    eyebrow: "Cashflow Entry",
+    title: "商家诊断单",
+    price: "399-599",
+    summary: "给发了内容却没人来问的中小商家，先看清卡在卖点、主页还是咨询入口。",
+    fit: ["本地生活商家", "轻服务主理人", "一人公司", "产品不错但讲不清的人"],
+    deliverables: ["账号现状诊断", "主页简介改写建议", "10 条优先选题", "咨询入口修正建议"],
+    boundary: "不做代运营，不承诺爆单，不提供无限改稿。",
+    cta: "申请诊断",
+    intent: "merchant_diagnosis",
+  },
+  {
+    id: "toolkit",
+    eyebrow: "Trust Entry",
+    title: "旺自己工具包",
+    price: "19.9",
+    summary: "给总想重启自己、但总被生活耗掉的人，一套低能量也能执行的状态重建工具。",
+    fit: ["低能量", "内耗拖延", "想先恢复秩序", "更需要清单而不是鸡汤"],
+    deliverables: ["低能量自救清单", "表达与边界模板", "30 天重建打卡表"],
+    boundary: "不承诺改命，不替代心理咨询，不提供一对一陪伴。",
+    cta: "获取工具包",
+    intent: "self_rebuild_toolkit",
+  },
+];
+
+const evidence = [
+  ["Signal Pool", "从真实抱怨、评论和支付线索里抽取可验证需求。"],
+  ["Dual Validation Kit", "用 14 天窗口分别验证个体版和商家版内容变现路径。"],
+  ["Offer Boundary", "每个入口都写清适合谁、不适合谁、交付物和不承诺事项。"],
+  ["Public OS", "把一次执行沉淀成文档、模板和可复用方法。"],
+];
+---
+
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="个人能力 OS：把真实问题变清楚，把下一步动作变轻，把一次交付沉淀成可复用能力资产。"
+    />
+    <title>个人能力 OS | One Person Company Operating Desk</title>
+  </head>
+  <body>
+    <div class="grain" aria-hidden="true"></div>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="个人能力 OS 首页">
+        <span class="brand-mark">OS</span>
+        <span>个人能力 OS</span>
+      </a>
+      <nav class="nav" aria-label="主要导航">
+        <a href="#system">系统</a>
+        <a href="#offers">入口</a>
+        <a href="#evidence">证据</a>
+        <a href="#contact">连接</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero section-pad">
+        <div class="hero-copy reveal">
+          <p class="kicker"><span></span> One Person Company Operating Desk</p>
+          <h1>把真实问题变清楚，把下一步动作变轻。</h1>
+          <p class="hero-lede">
+            这里记录一个人的赚钱、成长、传播和连接实验：用 AI 提速执行，用慢思考定义价值，把一次交付沉淀成可复用的能力资产。
+          </p>
+          <div class="hero-actions" aria-label="首屏行动">
+            <a class="button primary" href="#offers">查看双入口</a>
+            <a class="button ghost" href="#contact">发起连接</a>
+          </div>
+        </div>
+
+        <aside class="terminal-card reveal delay-1" aria-label="当前系统状态">
+          <div class="terminal-top">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <div class="terminal-body">
+            <p><strong>STATUS</strong> PUBLIC MVP</p>
+            <p><strong>DOMAIN</strong> yongfang190-eng.github.io</p>
+            <p><strong>MODE</strong> signal -> product -> asset</p>
+            <p><strong>RULE</strong> no fuzzy middle value</p>
+          </div>
+        </aside>
+      </section>
+
+      <section class="manifest section-pad" aria-label="核心宣言">
+        <div class="manifest-card reveal">
+          <span class="file-label">Manifest / 2026</span>
+          <p>
+            不做信息过载，不追逐抽象成长，不把 AI 生成物当最终答案。只处理真实存在、对别人有价值、值得深入判断、能被 AI 放大、能沉淀成复利资产的问题。
+          </p>
+        </div>
+      </section>
+
+      <section id="system" class="section-pad">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Capability OS</p>
+          <h2>六层个人能力系统</h2>
+          <p>这个站点不是作品陈列柜，而是一个公开的判断与交付系统。</p>
+        </div>
+        <div class="layer-grid">
+          {osLayers.map((layer, index) => (
+            <article class={`layer-card reveal delay-${Math.min(index + 1, 4)}`}>
+              <span class="layer-code">{layer.code}</span>
+              <p class="layer-name">{layer.name}</p>
+              <h3>{layer.title}</h3>
+              <p>{layer.body}</p>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section id="offers" class="section-pad offers-section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Monetization</p>
+          <h2>两个入口，不混成一团</h2>
+          <p>一个负责现金流，一个负责低门槛信任。每个产品都写清价格、交付物和边界。</p>
+        </div>
+        <div class="offer-grid">
+          {products.map((product, index) => (
+            <article class={`offer-card ${product.id} reveal delay-${index + 1}`}>
+              <div class="offer-head">
+                <span>{product.eyebrow}</span>
+                <strong>¥ {product.price}</strong>
+              </div>
+              <h3>{product.title}</h3>
+              <p class="offer-summary">{product.summary}</p>
+              <div class="offer-columns">
+                <div>
+                  <h4>适合</h4>
+                  <ul>
+                    {product.fit.map((item) => <li>{item}</li>)}
+                  </ul>
+                </div>
+                <div>
+                  <h4>交付</h4>
+                  <ul>
+                    {product.deliverables.map((item) => <li>{item}</li>)}
+                  </ul>
+                </div>
+              </div>
+              <p class="boundary">{product.boundary}</p>
+              <a class="button offer-button" href="#contact" data-intent={product.intent}>{product.cta}</a>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section id="evidence" class="section-pad evidence-section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Proof of Work</p>
+          <h2>用公开工作流建立信任</h2>
+          <p>比起包装“成功学”，这里更重视需求证据、交付边界和可复盘的过程。</p>
+        </div>
+        <div class="evidence-board reveal">
+          {evidence.map(([title, body], index) => (
+            <article class={`evidence-note note-${index + 1}`}>
+              <span>{String(index + 1).padStart(2, "0")}</span>
+              <h3>{title}</h3>
+              <p>{body}</p>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section class="coffee section-pad">
+        <div class="coffee-card reveal">
+          <div>
+            <p class="eyebrow">Coffee Chat</p>
+            <h2>轻量连接，不制造运营债</h2>
+            <p>
+              如果你也在做个人商业闭环、内容验证、AI 交付或一人公司，可以约一次 30 分钟 Coffee Chat。它是同频交流，不是长期陪跑或社群承诺。
+            </p>
+          </div>
+          <a class="button primary" href="#contact" data-intent="coffee_chat">约 Coffee Chat</a>
+        </div>
+      </section>
+
+      <section id="contact" class="section-pad contact-section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Intake Form</p>
+          <h2>告诉我你现在卡在哪里</h2>
+          <p>当前 MVP 用邮件提交，后续可替换为 GitHub Issues、Formspree、Netlify Forms 或自建 API。</p>
+        </div>
+        <form class="contact-form reveal" id="contact-form">
+          <div class="field-grid">
+            <label>
+              <span>称呼</span>
+              <input name="name" autocomplete="name" placeholder="怎么称呼你" required />
+            </label>
+            <label>
+              <span>联系方式</span>
+              <input name="contact" autocomplete="email" placeholder="邮箱 / 微信 / 小红书号" required />
+            </label>
+          </div>
+
+          <label>
+            <span>这次想聊什么</span>
+            <select name="intent" required>
+              <option value="merchant_diagnosis">商家诊断单</option>
+              <option value="self_rebuild_toolkit">旺自己工具包</option>
+              <option value="coffee_chat">Coffee Chat</option>
+            </select>
+          </label>
+
+          <label>
+            <span>当前最想解决的问题</span>
+            <textarea name="current_problem" rows="5" placeholder="用具体场景描述，不需要写漂亮。" required></textarea>
+          </label>
+
+          <div class="field-grid">
+            <label>
+              <span>预算 / 优先级</span>
+              <input name="budget_or_priority" placeholder="例如：想先诊断 / 只想拿工具包 / 本周想聊" />
+            </label>
+            <label>
+              <span>从哪里看到</span>
+              <input name="source" placeholder="GitHub / 小红书 / 朋友推荐 / 其他" />
+            </label>
+          </div>
+
+          <button class="button primary form-submit" type="submit">生成邮件</button>
+          <p class="form-note" id="form-note">提交后会打开你的邮件客户端，并自动填入表单内容。</p>
+        </form>
+      </section>
+
+      <section class="faq section-pad" aria-label="常见问题">
+        <div class="section-heading reveal">
+          <p class="eyebrow">FAQ</p>
+          <h2>先讲清边界</h2>
+        </div>
+        <div class="faq-grid">
+          <details class="reveal">
+            <summary>这是代运营吗？</summary>
+            <p>不是。商家诊断单只判断当前最该先修什么，并给出具体改法，不接管账号运营。</p>
+          </details>
+          <details class="reveal delay-1">
+            <summary>旺自己工具包是课程吗？</summary>
+            <p>不是。它是低客单工具包，强调清单、模板和最低可执行动作。</p>
+          </details>
+          <details class="reveal delay-2">
+            <summary>Coffee Chat 会变成社群吗？</summary>
+            <p>不会。MVP 阶段只做轻量连接，不承诺持续社群运营。</p>
+          </details>
+          <details class="reveal delay-3">
+            <summary>为什么要放在 GitHub Pages？</summary>
+            <p>它足够轻、可公开追踪、适合一人公司先建立可上线资产，而不是过早堆系统。</p>
+          </details>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>个人能力 OS / One Person Company Operating Desk</p>
+      <a href="#top">回到顶部</a>
+    </footer>
+
+    <script>
+      const form = document.querySelector<HTMLFormElement>("#contact-form");
+      const note = document.querySelector<HTMLElement>("#form-note");
+      const intentSelect = document.querySelector<HTMLSelectElement>('select[name="intent"]');
+
+      document.querySelectorAll<HTMLAnchorElement>("[data-intent]").forEach((link) => {
+        link.addEventListener("click", () => {
+          const intent = link.dataset.intent;
+          if (intentSelect && intent) {
+            intentSelect.value = intent;
+          }
+        });
+      });
+
+      form?.addEventListener("submit", (event) => {
+        event.preventDefault();
+        if (!note) return;
+
+        const data = new FormData(form);
+        const subject = `个人能力 OS 表单 - ${data.get("intent") || "new_intake"}`;
+        const body = [
+          `称呼：${data.get("name") || ""}`,
+          `联系方式：${data.get("contact") || ""}`,
+          `意图：${data.get("intent") || ""}`,
+          `当前问题：${data.get("current_problem") || ""}`,
+          `预算/优先级：${data.get("budget_or_priority") || ""}`,
+          `来源：${data.get("source") || ""}`,
+        ].join("\n");
+
+        const href = `mailto:yongfang190@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+        note.textContent = "正在打开邮件客户端。如果没有反应，请检查浏览器是否允许 mailto 链接。";
+        window.location.href = href;
+      });
+    </script>
+  </body>
+</html>

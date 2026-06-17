@@ -1,0 +1,10 @@
+.DS_Store
+node_modules/
+dist/
+.astro/
+.vercel/
+.netlify/
+*.log
+site/node_modules/
+site/dist/
+site/.astro/
