@@ -109,7 +109,10 @@ def official_urls(conf: Conference, year: int) -> list[str]:
     if conf.slug == "ndss":
         return [f"https://www.ndss-symposium.org/ndss{year}/accepted-papers/"]
     if conf.slug == "sp":
-        return [f"https://www.ieee-security.org/TC/SP{year}/program-papers.html"]
+        urls = [f"https://www.ieee-security.org/TC/SP{year}/program-papers.html"]
+        if year >= 2024:
+            urls.insert(0, f"https://sp{year}.ieee-security.org/accepted-papers.html")
+        return urls
     if conf.slug == "usenix":
         return [f"https://www.usenix.org/conference/usenixsecurity{yy}/technical-sessions"]
     if conf.slug == "ccs":
