@@ -1,10 +1,9 @@
-import { defineConfig } from "astro/config";
+import { defineConfig } from 'astro/config';
 
 export default defineConfig({
-  site: "https://yongfang190-eng.github.io",
-  base: "/",
-  output: "static",
-  devToolbar: {
-    enabled: false,
-  },
+  
+  // https://astro.build/config
+  output: 'static',
+  site: 'https://yongfang190-eng.github.io',
+  // base: '/'  // 用户主页不需要改 base
 });
